@@ -6,7 +6,7 @@ package frc.robot.subsystems.Indexer;
 
 /** Add your docs here. */
 public class IndexerConstants {
-    public static final int kMotorId = 0;
+    public static final int kMotorId = 2;
 
     public static final double kMotorSpeed = 0.5;
 }
