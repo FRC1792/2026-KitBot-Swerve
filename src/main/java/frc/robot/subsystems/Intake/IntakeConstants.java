@@ -6,7 +6,7 @@ package frc.robot.subsystems.Intake;
 
 /** Add your docs here. */
 public class IntakeConstants {
-    public static final int kMotorId = 0;
+    public static final int kMotorId = 1;
 
-    public static final double kMotorSpeed = 0.5;
+    public static final double kMotorSpeed = 0.85;
 }
